@@ -1,0 +1,46 @@
+# Two services: the FastAPI backend and the static React frontend. No
+# separate database container -- Phase 9 uses SQLite (a file under the
+# `finguard-data` volume), and ChromaDB runs embedded in the backend
+# process rather than as a server. Swapping SQLite for PostgreSQL later is
+# a DATABASE_URL change plus adding a `postgres:` service here; nothing
+# else in the app is SQLite-specific.
+#
+# First run:
+#   docker compose up -d --build
+#   docker compose run --rm backend python scripts/bootstrap_all.py
+#   (then reload the backend so it picks up the newly trained model)
+#   docker compose restart backend
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - finguard-data:/app/data
+      - finguard-models:/app/models
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  finguard-data:
+  finguard-models:

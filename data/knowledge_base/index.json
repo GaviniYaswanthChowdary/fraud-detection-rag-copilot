@@ -1,0 +1,816 @@
+{
+  "documents": [
+    {
+      "document_id": "CASE-2026-0001",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "crypto-exchange"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0001_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0002",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "gambling"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0002_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0003",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "chargeback_approved",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "gambling"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0003_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0004",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "electronics"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0004_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0005",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "jewelry"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0005_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0006",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "jewelry"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0006_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0007",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "jewelry"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0007_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0008",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "medium",
+      "outcome": "false_positive",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "gambling"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0008_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0009",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "chargeback_approved",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "electronics"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0009_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0010",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "chargeback_approved",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "jewelry"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0010_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0011",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "chargeback_approved",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "gift-cards"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0011_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0012",
+      "type": "case",
+      "category": "card_not_present",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "electronics"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0012_card_not_present.md"
+    },
+    {
+      "document_id": "CASE-2026-0013",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0013_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0014",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0014_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0015",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "under_investigation",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0015_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0016",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0016_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0017",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0017_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0018",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0018_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0019",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0019_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0020",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0020_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0021",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "under_investigation",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0021_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0022",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "under_investigation",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0022_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0023",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0023_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0024",
+      "type": "case",
+      "category": "account_takeover",
+      "risk_level": "high",
+      "outcome": "under_investigation",
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0024_account_takeover.md"
+    },
+    {
+      "document_id": "CASE-2026-0025",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "crypto-exchange"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0025_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0026",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "online-retail"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0026_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0027",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "online-retail"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0027_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0028",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "gift-cards"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0028_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0029",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "gift-cards"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0029_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0030",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "online-retail"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0030_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0031",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "gift-cards"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0031_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0032",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "online-retail"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0032_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0033",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "gift-cards"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0033_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0034",
+      "type": "case",
+      "category": "velocity_burst",
+      "risk_level": "high",
+      "outcome": "fraud_prevented",
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "gift-cards"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0034_velocity_burst.md"
+    },
+    {
+      "document_id": "CASE-2026-0035",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0035_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0036",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0036_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0037",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "high",
+      "outcome": "chargeback_denied",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0037_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0038",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0038_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0039",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0039_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0040",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "critical",
+      "outcome": "confirmed_fraud",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0040_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0041",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "high",
+      "outcome": "chargeback_denied",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0041_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0042",
+      "type": "case",
+      "category": "travel_fraud",
+      "risk_level": "critical",
+      "outcome": "chargeback_approved",
+      "tags": [
+        "travel-fraud",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0042_travel_fraud.md"
+    },
+    {
+      "document_id": "CASE-2026-0043",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0043_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0044",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0044_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0045",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0045_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0046",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0046_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0047",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0047_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0048",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0048_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0049",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0049_travel_false_positive.md"
+    },
+    {
+      "document_id": "CASE-2026-0050",
+      "type": "case",
+      "category": "travel_false_positive",
+      "risk_level": "low",
+      "outcome": "false_positive",
+      "tags": [
+        "travel-false-positive",
+        "legitimate-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\cases\\case-2026-0050_travel_false_positive.md"
+    },
+    {
+      "document_id": "SOP-001",
+      "type": "policy",
+      "category": "investigation_procedure",
+      "risk_level": "high",
+      "outcome": null,
+      "tags": [
+        "card-not-present",
+        "cnp-fraud",
+        "investigation",
+        "e-commerce"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_001_card_not_present_investigation.md"
+    },
+    {
+      "document_id": "SOP-002",
+      "type": "policy",
+      "category": "investigation_procedure",
+      "risk_level": "critical",
+      "outcome": null,
+      "tags": [
+        "account-takeover",
+        "ato",
+        "credential-compromise",
+        "remediation"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_002_account_takeover_response.md"
+    },
+    {
+      "document_id": "SOP-003",
+      "type": "policy",
+      "category": "investigation_procedure",
+      "risk_level": "high",
+      "outcome": null,
+      "tags": [
+        "velocity-burst",
+        "card-testing",
+        "automated-fraud",
+        "thresholds"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_003_velocity_card_testing.md"
+    },
+    {
+      "document_id": "SOP-004",
+      "type": "policy",
+      "category": "investigation_procedure",
+      "risk_level": "medium",
+      "outcome": null,
+      "tags": [
+        "travel",
+        "false-positive",
+        "impossible-travel",
+        "international"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_004_travel_notification_false_positives.md"
+    },
+    {
+      "document_id": "SOP-005",
+      "type": "policy",
+      "category": "regulatory",
+      "risk_level": "medium",
+      "outcome": null,
+      "tags": [
+        "chargeback",
+        "dispute",
+        "reg-e",
+        "evidence"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_005_chargeback_dispute_investigation.md"
+    },
+    {
+      "document_id": "SOP-006",
+      "type": "policy",
+      "category": "customer_communication",
+      "risk_level": "medium",
+      "outcome": null,
+      "tags": [
+        "verification",
+        "kba",
+        "customer-contact",
+        "phishing-prevention"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_006_customer_verification_standards.md"
+    },
+    {
+      "document_id": "SOP-007",
+      "type": "policy",
+      "category": "escalation",
+      "risk_level": "high",
+      "outcome": null,
+      "tags": [
+        "escalation",
+        "sla",
+        "severity-tiers"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_007_escalation_matrix.md"
+    },
+    {
+      "document_id": "SOP-008",
+      "type": "policy",
+      "category": "regulatory",
+      "risk_level": "critical",
+      "outcome": null,
+      "tags": [
+        "regulatory",
+        "sar",
+        "reg-e",
+        "compliance"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_008_regulatory_reporting.md"
+    },
+    {
+      "document_id": "SOP-009",
+      "type": "policy",
+      "category": "governance",
+      "risk_level": "critical",
+      "outcome": null,
+      "tags": [
+        "model-risk",
+        "human-in-the-loop",
+        "ai-governance",
+        "guardrails"
+      ],
+      "source_path": "data\\knowledge_base\\policies\\sop_009_model_risk_human_in_loop.md"
+    }
+  ],
+  "summary": {
+    "n_documents": 59,
+    "n_cases": 50,
+    "n_policies": 9,
+    "case_category_counts": {
+      "card_not_present": 12,
+      "account_takeover": 12,
+      "velocity_burst": 10,
+      "travel_fraud": 8,
+      "travel_false_positive": 8
+    },
+    "case_outcome_counts": {
+      "confirmed_fraud": 21,
+      "chargeback_approved": 5,
+      "false_positive": 9,
+      "fraud_prevented": 9,
+      "under_investigation": 4,
+      "chargeback_denied": 2
+    },
+    "case_risk_level_counts": {
+      "high": 30,
+      "medium": 1,
+      "critical": 11,
+      "low": 8
+    },
+    "policy_ids": [
+      "SOP-001",
+      "SOP-002",
+      "SOP-003",
+      "SOP-004",
+      "SOP-005",
+      "SOP-006",
+      "SOP-007",
+      "SOP-008",
+      "SOP-009"
+    ]
+  }
+}

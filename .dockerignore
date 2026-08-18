@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+.git/
+*.md
+!README.md
+
+# Generated artifacts -- produced inside the container by bootstrap_all.py,
+# not shipped in the build context.
+data/raw/
+data/processed/
+data/chroma/
+data/knowledge_base/cases/
+data/knowledge_base/index.json
+data/*.db
+models/*.joblib
+
+frontend/node_modules/
+frontend/dist/
